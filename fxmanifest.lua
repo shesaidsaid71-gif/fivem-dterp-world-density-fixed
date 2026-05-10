@@ -1,0 +1,9 @@
+fx_version 'cerulean'
+game 'gta5'
+
+author 'ShiayaDev'
+description 'Density Controller Vehicles & Npcs'
+version '1.0.0'
+
+server_script 'state_sync.lua'
+client_script "traffic.lua"
